@@ -1,6 +1,6 @@
 module github.com/hikicoll/pgcool
 
-go 1.25.1
+go 1.24.5
 
 require (
 	github.com/jackc/pgx/v5 v5.7.6
